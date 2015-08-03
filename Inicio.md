@@ -1,0 +1,10 @@
+## Odoo Argentina Technical Guidelines
+Como contribuir?
+* [[Testeando]] y [[Reportando Incidencias]]
+* [[Traduciendo]]
+* [[Haciendo Pull Requests]]
+* Respondiendo Preguntas y Documentando en [Odoo Argentina](http://www.odooargentina.com/)
+
+Links de interés:
+* [Odoo Technical Documentation](https://www.odoo.com/documentation/8.0/)
+* [Foro y blog Odoo Argentina](http://www.odooargentina.com/)
