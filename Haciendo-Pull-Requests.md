@@ -1,4 +1,4 @@
-## Guideleness
+## Guidelines
 1. Make sure you target the right branch
 2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
 3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
@@ -9,7 +9,12 @@
 8. No conflicts! Rebase off the target branch just before submitting
 9. Check on your PR that all tests are green
 
-## Creando y configurando nuestro fork
+## Pasos
+1. Crearemos y clonamos un fork en nuestro usuario o una organización
+2. Hacemos las modificaciones pertinentes (commit and push)
+3. Proponemos un pull request
+
+## Creando y configurando un fork
 Crearemos un fork en un usuario u organización (en nuestro caso en "adhoc-dev"). Ver:
 * [Doc Sensilla](https://guides.github.com/activities/forking/)
 o
