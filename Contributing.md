@@ -1,4 +1,4 @@
-# Reportando Incidencias
+# Reporting Issues
 
 1. No need to create an issue if you're [making a PR](#making-pull-requests) to fix it. Describe the issue in the PR, it's the same as an issue, but with higher priority!
 2. Double-check that the issue still occurs with the latest version of Odoo Argentina (you can easily test following on [Odoo Argentina en 3 pasos](http://www.odooargentina.com/page/instalar-con-docker-all-in-one)). In the future you can also test it on [Odoo Argentina Runbot](http://runbot.odooargentina.com)
@@ -53,10 +53,6 @@ Making Pull Requests
 8. No conflicts! Rebase off the target branch just before submitting
 9. Check on your PR that all tests are green
 
-How can I translate Odoo in my language?
-----------------------------------------
-The translations are managed on a different platform than GitHub and synchronised periodically. Do not create pull requests to change the translations.
-TODO
 
 Meaning of labels
 -----------------
