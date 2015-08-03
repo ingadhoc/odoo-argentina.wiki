@@ -1,5 +1,3 @@
-# Reporting Issues
-
 1. No need to create an issue if you're [making a PR](#making-pull-requests) to fix it. Describe the issue in the PR, it's the same as an issue, but with higher priority!
 2. Double-check that the issue still occurs with the latest version of Odoo Argentina (you can easily test following on [Odoo Argentina en 3 pasos](http://www.odooargentina.com/page/instalar-con-docker-all-in-one)). In the future you can also test it on [Odoo Argentina Runbot](http://runbot.odooargentina.com)
 3. [Search](https://github.com/ingadhoc/odoo-argentina/issues) for similar issues before reporting anything
