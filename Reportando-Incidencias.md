@@ -37,29 +37,3 @@ For web or rendering issues, do not forget to specify the operating system and b
 
 Don't forget that a bug obvious to you may not be to others (maybe not using the same modules, etc.), don't neglect reproducing conditions !
 
-Translating Odoo
-----------------
-See the dedicated [[Translations]] page.
-
-Making Pull Requests
---------------------
-1. Make sure you target the right branch
-2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
-3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
-4. There are restrictions on the kind of [changes allowed in stable series](#what-does-stable-mean)
-5. Explain **why** you are doing a change, not **what** (should be understandable from the diff)
-6. TODO (not yet implemented) Do not use Pull Requests to update translations, this is done using an external system (See our [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details) 
-7. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
-8. No conflicts! Rebase off the target branch just before submitting
-9. Check on your PR that all tests are green
-
-
-Meaning of labels
------------------
-
-- **blocked**: a fix or information from the author of the request is required before merging
-- **confirmed**: issue was validated by qualification team
-- **need review**: a second level of review is required
-- **wishlist**: new feature, to discuss whether it will be integrated
-- **RDWIP**: Internal pull request, work in progress (by Odoo R&D team)
-- **OE**: pull request created to solve an Odoo enterprise ticket
