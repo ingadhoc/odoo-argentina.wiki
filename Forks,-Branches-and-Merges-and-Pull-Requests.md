@@ -13,7 +13,7 @@ Y luego configuramos para actualizar nuestro fork desde repo original con:
 Vamos al repo original y copiamos la URL de clonado
 Agregamos dicha url como upstream con:
 
-    $ git remote add upstream URL
+    $ git remote add upstream [URL]
 
 Para chequear hacemos
 
@@ -21,8 +21,25 @@ Para chequear hacemos
 
 
 ## Sincronizar fork con repo origen
-    $ git remote -v
+Podemos ver documentación ofical en https://help.github.com/articles/syncing-a-fork/
 
+Traemos información de origen
+
+    $ git fetch upstream
+
+Nos situamos en nuestro branch que queremos sincronizar
+
+    $ git checkout [nombre branch]
+
+Hacemos un merge o un rebase desde el branch upstram correspondiente, tipicamente de igual nombre
+
+    $ git merge upstream/[nombre branch]
+
+o
+
+    $ git rebase upstream/[nombre branch]
+
+Hacemos merge 
 ## Realizar un pull request (PR)
 Lo ideal es actualizar nuestro fork desde el origen al inicio de la modificación y al final de la misma [[Sincronizar fork con repo origen]]
 
