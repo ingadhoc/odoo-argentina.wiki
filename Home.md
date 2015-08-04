@@ -5,8 +5,8 @@
 * [[Traduciendo]]
 * Haciendo Pull Requests
  * [[Directrices para Pull Requests]]
+ * [[Preparar Fork y clon]]
  * [[Como hacer un Pull Requests en 6 pasos]]
- * [[Como hacer un Pull Requests? - Avanzado]]
 * [[Haciendo Pull Requests para sumar otros módulos]]
 * Respondiendo Preguntas y Documentando en [Odoo Argentina](http://www.odooargentina.com/)
 
