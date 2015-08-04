@@ -1,30 +1,4 @@
-## Pasos
-Basicamente haremos lo siguiente:
-
-1. Crearemos y clonamos un fork en nuestro usuario o una organización
-2. Mantenemos sincronizado nuestro fork con el repositorio origen
-3. Hacemos las modificaciones pertinentes (commit and push)
-4. Proponemos un pull request
-
-### Crearemos y clonamos un fork
-Documentación de referencia https://guides.github.com/activities/forking y [Doc oficial de github](https://help.github.com/articles/fork-a-repo/)
-Desde la web de github, crearemos un fork en un usuario u organización (en nuestro caso en "adhoc-dev").
-
-Clonar fork localmente. Por ej:
-
-    $ git clone git@github.com:adhoc-dev/odoo.git
-
-Luego configuramos para actualizar nuestro fork desde repo original. Para eso, vamos al repo original y copiamos la URL de clonado.
-Agregamos dicha url como upstream con:
-
-    $ git remote add upstream [URL]
-
-Para chequear hacemos
-
-    $ git remote -v
-
-
-### Mantenemos sincronizado nuestro fork con el repositorio origen
+### Sobre mantener sincronizado nuestro fork con el repositorio origen
 Podemos ver documentación ofical en https://help.github.com/articles/syncing-a-fork/
 
 #### Alternativa 1
@@ -58,7 +32,7 @@ En un solo paso hacemos el pull desde upstream y branch origen a un branch desti
 
     $ git fetch upstream [branch origen]:[branch destino]
 
-### Hacemos las modificaciones pertinentes
+### Sobre como hacer las modificaciones pull requests
 #### Alternativa 1
 Actualizamos con cualquiera de los pasos anteriores.
 Hacemos las modificaciones de código.
