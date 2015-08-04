@@ -38,22 +38,36 @@ Para chequear hacemos
 ### Mantenemos sincronizado nuestro fork con el repositorio origen
 Podemos ver documentación ofical en https://help.github.com/articles/syncing-a-fork/
 
+#### Alternativa 1
 Traemos información de origen
 
     $ git fetch upstream
 
-Nos situamos en nuestro branch que queremos sincronizar
+Nos situamos en nuestro branch que queremos sincronizar ([branch destino])
 
-    $ git checkout [nombre branch]
+    $ git checkout [branch destino]
 
-Hacemos un merge o un rebase desde el branch upstram correspondiente, tipicamente de igual nombre
+Hacemos un merge o un rebase desde el [branch origen] upstram correspondiente, tipicamente de igual nombre
 
-    $ git merge upstream/[nombre branch]
+    $ git merge upstream/[branch origen]
 
 o
 
-    $ git rebase upstream/[nombre branch]
+    $ git rebase upstream/[branch origen]
+
+#### Alternativa 2
+Nos situamos en nuestro branch que queremos sincronizar ([branch destino])
+
+    $ git checkout [branch destino]
+
+Hacemos un pull (fetch and merge) directamente desde el upstream y el branch origen
+
+    $ git pull upstream [branch origen]
+
+#### Alternativa 3
+En un solo paso hacemos el pull desde upstream y branch origen a un branch destino
+
+    $ git pull upstream [branch origen]:[branch destino]
 
 ### Proponemos un pull request
 Entramos al branch subido y creamos el pull request en cuestión
-
