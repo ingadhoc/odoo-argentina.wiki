@@ -10,7 +10,8 @@
 9. Check on your PR that all tests are green
 
 ## Pasos
-Basicamente haremos lo siguiente
+Basicamente haremos lo siguiente>
+
 1. Crearemos y clonamos un fork en nuestro usuario o una organización
 2. Mantenemos sincronizado nuestro fork con el repositorio origen
 3. Hacemos las modificaciones pertinentes (commit and push)
