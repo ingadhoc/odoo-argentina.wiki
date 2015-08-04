@@ -10,23 +10,21 @@
 9. Check on your PR that all tests are green
 
 ## Pasos
+Basicamente haremos lo siguiente
 1. Crearemos y clonamos un fork en nuestro usuario o una organización
-2. Hacemos las modificaciones pertinentes (commit and push)
-3. Proponemos un pull request
+2. Mantenemos sincronizado nuestro fork con el repositorio origen
+3. Hacemos las modificaciones pertinentes (commit and push)
+4. Proponemos un pull request
 
-## Creando y configurando un fork
-Crearemos un fork en un usuario u organización (en nuestro caso en "adhoc-dev"). Ver:
-* [Doc Sensilla](https://guides.github.com/activities/forking/)
-o
-* [Doc oficial de github](https://help.github.com/articles/fork-a-repo/)
+### Crearemos y clonamos un fork
+Documentación de referencia https://guides.github.com/activities/forking y [Doc oficial de github](https://help.github.com/articles/fork-a-repo/)
+Desde la web de github, crearemos un fork en un usuario u organización (en nuestro caso en "adhoc-dev").
 
-### En resumen sería
 Clonar fork localmente. Por ej:
 
     $ git clone git@github.com:adhoc-dev/odoo.git
 
-Y luego configuramos para actualizar nuestro fork desde repo original con:
-Vamos al repo original y copiamos la URL de clonado
+Luego configuramos para actualizar nuestro fork desde repo original. Para eso, vamos al repo original y copiamos la URL de clonado.
 Agregamos dicha url como upstream con:
 
     $ git remote add upstream [URL]
@@ -36,7 +34,7 @@ Para chequear hacemos
     $ git remote -v
 
 
-## Sincronizar fork con repo origen
+### Mantenemos sincronizado nuestro fork con el repositorio origen
 Podemos ver documentación ofical en https://help.github.com/articles/syncing-a-fork/
 
 Traemos información de origen
@@ -55,25 +53,6 @@ o
 
     $ git rebase upstream/[nombre branch]
 
-Hacemos merge 
-## Realizar un pull request (PR)
-Lo ideal es actualizar nuestro fork desde el origen al inicio de la modificación y al final de la misma [[Sincronizar fork con repo origen]]
-
-Creamos un branch de ser necesario
-
-    $ git checkout -b [nombre branch]
-
-Hacemos un commit, por ejemplo
-
-    $ git commit -a
-
-Hacemos un push
-
-    $ git push
-
-o si aún no hemos subido el branch hacemos:
-
-    $ git push origin [nombre branch]
-
-Entramos a nuestro for en github y creamos el pull request en cuestión
+### Proponemos un pull request
+Entramos al branch subido y creamos el pull request en cuestión
 
