@@ -3,7 +3,7 @@
 ### Como contribuir?
 * [[Testeando]] y [[Reportando Incidencias]]
 * [[Traduciendo]]
-* [[Haciendo Pull Requests]]
+* Haciendo Pull Requests
  * [[Directrices para Pull Requests]]
  * [[Como hacer un Pull Requests en 6 pasos]]
  * [[Como hacer un Pull Requests? - Avanzado]]
