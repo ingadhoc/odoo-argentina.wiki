@@ -65,9 +65,9 @@ Hacemos un pull (fetch and merge) directamente desde el upstream y el branch ori
     $ git pull upstream [branch origen]
 
 #### Alternativa 3
-En un solo paso hacemos el pull desde upstream y branch origen a un branch destino
+En un solo paso hacemos el pull desde upstream y branch origen a un branch destino (solo funciona si estamos haciendo un fast-forward)[fuente](http://stackoverflow.com/questions/3216360/merge-update-and-pull-git-branches-without-using-checkouts)
 
-    $ git pull upstream [branch origen]:[branch destino]
+    $ git fetch upstream [branch origen]:[branch destino]
 
 ### Proponemos un pull request
 Entramos al branch subido y creamos el pull request en cuestión
