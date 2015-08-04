@@ -1,0 +1,1 @@
+Para esto por ahora recomendamos seguir el siguiente wiki https://github.com/odoomrp/odoomrp-wip/wiki/Migration-to-OCA
