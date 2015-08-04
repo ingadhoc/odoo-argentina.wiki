@@ -69,5 +69,24 @@ En un solo paso hacemos el pull desde upstream y branch origen a un branch desti
 
     $ git fetch upstream [branch origen]:[branch destino]
 
+### Hacemos las modificaciones pertinentes
+Tipicamente haríamos algo así.
+Hacemos las modificaciones de código.
+Nos situamos en el branch desde el cual queremos hacer un arreglo, por ejemplo:
+
+    $ git checkout 8.0
+
+Creamos y nos situamos en un branch para la modificación. Por ej:
+
+    $ git checkout -b 8.0.fix1
+
+Hacemos un commit, por ejemplo:
+
+    $ git commit -am 'FIX partner onchange'
+
+Subimos este nuevo branch
+
+    $ git push origin 8.0.fix1
+
 ### Proponemos un pull request
 Entramos al branch subido y creamos el pull request en cuestión
