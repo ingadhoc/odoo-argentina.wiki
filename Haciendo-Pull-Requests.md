@@ -70,7 +70,8 @@ En un solo paso hacemos el pull desde upstream y branch origen a un branch desti
     $ git fetch upstream [branch origen]:[branch destino]
 
 ### Hacemos las modificaciones pertinentes
-Tipicamente haríamos algo así.
+#### Alternativa 1
+Actualizamos con cualquiera de los pasos anteriores.
 Hacemos las modificaciones de código.
 Nos situamos en el branch desde el cual queremos hacer un arreglo, por ejemplo:
 
@@ -87,6 +88,24 @@ Hacemos un commit, por ejemplo:
 Subimos este nuevo branch
 
     $ git push origin 8.0.fix1
+
+#### Alternativa 2
+Actualizamos el remote upstream
+
+    $ git fetch upstream
+
+Generamos un nuevo branch para la modificacion ([branch mod]) desde upstream/[branch origen] 
+
+    $ git checkout -b [branch mod] upstream/[branch origen]
+
+
+Hacemos un commit, por ejemplo:
+
+    $ git commit -am 'FIX partner onchange'
+
+Subimos este nuevo branch
+
+    $ git push origin [branch mod]
 
 ### Proponemos un pull request
 Entramos al branch subido y creamos el pull request en cuestión
