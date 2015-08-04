@@ -1,6 +1,6 @@
-Para seguir este procedimento necesitarás disponerde un fork clonado en nuestra pc y con el upstream configurado. Si aún no lo tienes primero ve a [[Como hacer un Pull Requests? Avanzado]]
+Un Pull Request es una solicitud para mezclar código que hemos modificado con el código principal
 
-1. Actualizamos el remote upstream: `$ git fetch upstream`
+1. Actualizamos el remote upstream para tener el último código: `$ git fetch upstream`
 2. Generamos un nuevo branch para la modificacion ([branch mod]) desde upstream/[branch origen]: `$ git checkout -b [branch mod] upstream/[branch origen]`
 3. Hacemos las modificaciones del código
 4. Hacemos un commit, por ejemplo: `$ git commit -am 'FIX partner onchange'`
