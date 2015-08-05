@@ -10,6 +10,7 @@
  * [[Crear un fork y clonarlo]]
  * [[Hacer modificaciones y crear Pull Request]]
  * [[Haciendo Pull Requests para sumar otros módulos]]
+  * [[Alternativa sin clonar fork (clonando repo original)]]
  * [[Más informacion sobre forks y pull requests]]
 
 ### Links de interés:
