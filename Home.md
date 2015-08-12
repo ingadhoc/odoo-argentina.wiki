@@ -1,20 +1,20 @@
-## Bienvenidos al wiki de Odoo Argentina!
+## Welcome to the Wiki of Odoo Argentina!
 
-### Como contribuir?
-* Funcionales:
- * [[Testeando]] y [[Reportando Incidencias]]
- * [[Traduciendo]]
- * Respondiendo Preguntas y Documentando en [Odoo Argentina](http://www.odooargentina.com/)
-* Desarrolladores:
-  * [[Directrices para Pull Requests]]
-  * Alternativa 1 (clonamos un fork):
-    * [[Crear un fork y clonarlo]]
-    * [[Hacer modificaciones y crear Pull Request]]
-  * Alternativa 2 (clonamos original):
-    * [[Alternativa sin clonar fork (clonando repo original)]]
-  * [[Haciendo Pull Requests para sumar otros módulos]]
-  * [[Más informacion sobre forks y pull requests]]
+### How to Contribute?
+* Functionals:
+ * [[Testing]] y [[Reporting Isses]]
+ * [[Translating]]
+ * Answering Questions and Documenting in [Odoo Argentina](http://www.odooargentina.com/)
+* Developers:
+  * [[Guidelines for Pull Requests]]
+  * Alternative 1 (cloning a fork):
+    * [[Create fork y clone it]]
+    * [[Do Modifications and create Pull Request]]
+  * Alternative 2 (cloning original):
+    * [[Alternative without using fork cloning (cloning original repository)]]
+  * [[Making Pull Requests to add other modules]]
+  * [[More information about forks and pull requests]]
 
-### Links de interés:
+### Interesnting Links:
 * [Odoo Technical Documentation](https://www.odoo.com/documentation/8.0/)
 * [Foro y blog Odoo Argentina](http://www.odooargentina.com/)
