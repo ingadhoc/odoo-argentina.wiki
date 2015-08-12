@@ -8,7 +8,7 @@
 * Developers:
   * [[Guidelines for Pull Requests]]
   * Alternative 1 (cloning a fork):
-    * [[Create fork y clone it]]
+    * [[Create fork and clone it]]
     * [[Do Modifications and create Pull Request]]
   * Alternative 2 (cloning original):
     * [[Alternative without using fork cloning (cloning original repository)]]
