@@ -15,6 +15,6 @@
   * [[Making Pull Requests to add other modules]]
   * [[More information about forks and pull requests]]
 
-### Interesnting Links:
+### Interesting Links:
 * [Odoo Technical Documentation](https://www.odoo.com/documentation/8.0/)
 * [Foro y blog Odoo Argentina](http://www.odooargentina.com/)
