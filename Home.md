@@ -6,6 +6,7 @@
  * [[Translating]]
  * Answering Questions and Documenting in [Odoo Argentina](http://www.odooargentina.com/)
 * Developers:
+  * [[Contributing Guidelines]]
   * [[Guidelines for Pull Requests]]
   * Alternative 1 (cloning a fork):
     * [[Create fork and clone it]]
