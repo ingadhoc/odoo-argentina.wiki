@@ -15,6 +15,7 @@
     * [[Alternative without using fork cloning (cloning original repository)]]
   * [[Making Pull Requests to add other modules]]
   * [[More information about forks and pull requests]]
+  * [[Sincronizando Traducciones]]
 
 ### Interesting Links:
 * [Odoo Technical Documentation](https://www.odoo.com/documentation/8.0/)
