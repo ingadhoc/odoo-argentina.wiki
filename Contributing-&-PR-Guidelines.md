@@ -1,3 +1,7 @@
+## Contributing Guidelines
+We follow same guidelines than OCA Please read: https://github.com/OCA/maintainer-tools/blob/master/CONTRIBUTING.md#version-numbers
+
+## PR Guidelines
 1. Make sure you target the right branch
 2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
 3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
