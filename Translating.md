@@ -14,3 +14,7 @@ Antes que nada recomendable ver las guías y material de traducciones oficial de
 * Elegir el proyecto deseado
 * Hacer click en "Unirse al Equipo" y selecciónar el idioma (si entendimos bien el punto **Importante** deberíamos pedir "spanish" y solamente para algun que otro termino "spanish (argentina)"
 * Aguardamos la aprobación de los términos (o si tenemos permisos los aprobamos) y aguardamos la sincronización a los repositorios en github
+
+### Como actualizar mi base de datos?
+* Hacer un pull a los repositorios correspondientes
+* Ir a Idiomas/cargar una traducción y volver a elegir el idioma deseado (no haría falta marcar "Sobrescribir Términos Existentes")
