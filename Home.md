@@ -1,5 +1,7 @@
 ## Welcome to the Wiki of Odoo Argentina!
 
+Sugerencias para esta documentación? por favor carga un issue [aquí](https://github.com/ingadhoc/odoo-argentina/issues)
+
 ### How to Contribute?
 * Functionals:
  * [[Testing]] y [[Reporting Isses]]
