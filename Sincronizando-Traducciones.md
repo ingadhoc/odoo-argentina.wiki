@@ -1,3 +1,5 @@
+**IMPORTANTE:** Para poder sincronizar las traducciones se requiere permiso para hacer commits en los repositorios de github correspondientes
+
 * Descargar proyecto [maintainer-tools](https://github.com/OCA/maintainer-tools) de la OCA y seguir sus pasos de instalación. (por ahora falta el paso `pip install -r requirements.txt`)
 * Hacer login de github con `oca-github-login USERNAME`
 * Editamos el archivo oca.cfg con `subl oca.cfg`, completando con nuestro **usuario, contraseña y organización** (adhoc) de transifex (en sección transifex)
