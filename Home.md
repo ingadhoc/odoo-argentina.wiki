@@ -6,13 +6,14 @@
  * [[Translating]]
  * Answering Questions and Documenting in [Odoo Argentina](http://www.odooargentina.com/)
 * Developers:
-  * [[Contributing Guidelines]]
-  * [[Guidelines for Pull Requests]]
-  * Alternative 1 (cloning a fork):
-    * [[Create fork and clone it]]
-    * [[Do Modifications and create Pull Request]]
-  * Alternative 2 (cloning original):
-    * [[Alternative without using fork cloning (cloning original repository)]]
+  * [[Contributing & PR Guidelines]]
+  * [[Formar parte]]
+  * Como hacer un PR para sugerir cambios?
+    * Alternative 1 (cloning original, recommended):
+      * [[Alternative without using fork cloning (cloning original repository)]]
+    * Alternative 2 (cloning a fork):
+      * [[Create fork and clone it]]
+      * [[Do Modifications and create Pull Request]]
   * [[Making Pull Requests to add other modules]]
   * [[More information about forks and pull requests]]
   * [[Sincronizando Traducciones]]
