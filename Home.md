@@ -4,7 +4,7 @@ Sugerencias para esta documentación? por favor carga un issue [aquí](https://g
 
 ### How to Contribute?
 * Functionals:
- * [[Testing]] y [[Reporting Isses]]
+ * [[Testing]] y [[Reporting Issues]]
  * [[Translating]]
  * Answering Questions and Documenting in [Odoo Argentina](http://www.odooargentina.com/)
  * [[Validando los PR e Issues]]
