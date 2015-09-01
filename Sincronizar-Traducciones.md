@@ -1,0 +1,6 @@
+* Descargar proyecto [maintainer-tools](https://github.com/OCA/maintainer-tools) de la OCA y seguir sus pasos de instalación. (por ahora falta el paso `pip install -r requirements.txt`)
+* Hacer login de github con `oca-github-login USERNAME`
+* Editamos el archivo oca.cfg con `subl oca.cfg`, completando con usuario nuestro y contaseña de transifex (en sección transifex)
+* Sincronizar traducciones:
+  * Sincronizar un solo proyecto o una lista de proyectos (separando con ,) `oca-tx-pull -t ingadhoc --p ingadhoc-odoo-infrastructure-8-0`
+  * Sincronizar todos los proyectos a los cuales el usuario tiene acceso `oca-tx-pull -t ingadhoc`
