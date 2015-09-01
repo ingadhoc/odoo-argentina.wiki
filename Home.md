@@ -5,6 +5,7 @@
  * [[Testing]] y [[Reporting Isses]]
  * [[Translating]]
  * Answering Questions and Documenting in [Odoo Argentina](http://www.odooargentina.com/)
+ * [[Validando los PR e Issues]]
 * Developers:
   * [[Contributing & PR Guidelines]]
   * [[Formar parte]]
